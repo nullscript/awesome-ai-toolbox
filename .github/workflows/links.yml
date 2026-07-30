@@ -1,0 +1,31 @@
+name: Check catalog
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check catalog structure
+        run: python3 scripts/check_catalog.py
+      - name: Check external links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --accept 200,204,206,403,429
+            --exclude-mail
+            README.md CONTRIBUTING.md
+          # Some AI product sites block CI traffic; keep the scheduled report
+          # visible without blocking otherwise valid catalog contributions.
+          fail: false

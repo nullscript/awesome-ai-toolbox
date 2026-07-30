@@ -1,0 +1,78 @@
+name: Suggest an AI tool
+description: Propose one useful AI tool for the curated list
+title: "Add: "
+labels:
+  - tool suggestion
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion. Please submit one tool per issue and disclose any affiliation.
+  - type: input
+    id: name
+    attributes:
+      label: Tool name
+      placeholder: Example AI
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official website
+      placeholder: https://example.com/
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - AI Assistants & Search
+        - Image & Design
+        - Video & Avatars
+        - Audio, Voice & Music
+        - Writing & Content
+        - Coding & App Building
+        - Research & Data
+        - Productivity & Automation
+        - Marketing & Social Media
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What does it do?
+      description: Use one factual sentence without marketing superlatives.
+    validations:
+      required: true
+  - type: textarea
+    id: distinction
+    attributes:
+      label: Why is it distinct?
+      description: Explain why it adds value beyond tools already listed.
+    validations:
+      required: true
+  - type: dropdown
+    id: affiliation
+    attributes:
+      label: Are you affiliated with this tool?
+      options:
+        - "No"
+        - "Yes — I will explain below"
+    validations:
+      required: true
+  - type: textarea
+    id: disclosure
+    attributes:
+      label: Affiliation disclosure
+      description: If yes, describe your relationship with the product.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: I searched the README and did not find this tool.
+          required: true
+        - label: This link is the official website and contains no affiliate tracking.
+          required: true
