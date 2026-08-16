@@ -60,6 +60,7 @@ The AI landscape is noisy. This list focuses on useful products with a clear pur
 | [Descript](https://www.descript.com/) | Text-based audio and video editing | Edit recordings like a document, remove filler words, and generate captions or voice. |
 | [OpusClip](https://www.opus.pro/) | Repurposing long videos | Finds highlights and converts long videos into captioned short clips. |
 | [VEED](https://www.veed.io/) | Browser-based video production | Combines recording, captions, translation, avatars, and editing in one web editor. |
+| [videos.social](https://videos.social/?utm_source=nullscript-awesome-ai-toolbox&utm_medium=directory&utm_campaign=listing-wave-d) | Blog and PDF to faceless video | Turns writing into an editable faceless draft rather than a locked regenerate loop. |
 
 ## Audio, Voice & Music
 
